@@ -1494,7 +1494,7 @@ function Static:update(t, dt)
         Application:draw_sphere(self._parent._spawn_position, 30, 0, 1, 0)
     end
 
-    local color = BLE.Options:GetValue("AccentColor"):with_alpha(1)
+    local color = BLE.Options:GetValue("SelectionColor"):with_alpha(1)
     self._pen:set(color)
     local draw_bodies = self:Val("DrawBodies")
     if managers.viewport:get_current_camera() then

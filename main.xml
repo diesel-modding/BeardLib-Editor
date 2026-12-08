@@ -140,6 +140,7 @@
         <options>
             <option type="number" default_value="3" name="LevelsColumns"/>
             <option type="Color" default_value="Color('4272d9')" name="AccentColor"/>
+            <option type="Color" default_value="Color('4272d9')" name="SelectionColor"/>
             <option type="Color" default_value="Color('99333333')" name="BackgroundColor"/>
             <option type="Color" default_value="Color('f21e1e1e')" name="ContextMenusBackgroundColor"/>
             <option type="Color" default_value="Color('99282828')" name="BoxesBackgroundColor"/>
